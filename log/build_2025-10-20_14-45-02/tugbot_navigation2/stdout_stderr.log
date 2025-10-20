@@ -1,0 +1,25 @@
+-- Install configuration: ""
+-- Up-to-date: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2//launch
+-- Up-to-date: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2//launch/navigation2.launch.py
+-- Up-to-date: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2//config
+-- Up-to-date: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2//config/navigation2.yaml
+-- Up-to-date: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2//rviz
+-- Up-to-date: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2//rviz/nav2.rviz
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2//map
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2//scripts
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2//scripts/save_map.sh
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/ament_index/resource_index/package_run_dependencies/tugbot_navigation2
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/ament_index/resource_index/parent_prefix_path/tugbot_navigation2
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/environment/ament_prefix_path.sh
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/environment/ament_prefix_path.dsv
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/environment/path.sh
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/environment/path.dsv
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/local_setup.bash
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/local_setup.sh
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/local_setup.zsh
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/local_setup.dsv
+-- Up-to-date: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/package.dsv
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/ament_index/resource_index/packages/tugbot_navigation2
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/cmake/tugbot_navigation2Config.cmake
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/cmake/tugbot_navigation2Config-version.cmake
+-- Installing: /home/bithan/ros2_ws/install/tugbot_navigation2/share/tugbot_navigation2/package.xml

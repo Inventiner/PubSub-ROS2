@@ -1,0 +1,20 @@
+[0.289s] Invoking command in '/home/bithan/ros2_ws/build/tugbot_ros2_pkgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bithan/ros2_ws/install/my_robot_pkg:/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_ros2_pkgs -- -j16 -l16
+[0.369s] Invoked command in '/home/bithan/ros2_ws/build/tugbot_ros2_pkgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bithan/ros2_ws/install/my_robot_pkg:/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_ros2_pkgs -- -j16 -l16
+[0.373s] Invoking command in '/home/bithan/ros2_ws/build/tugbot_ros2_pkgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bithan/ros2_ws/install/my_robot_pkg:/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_ros2_pkgs
+[0.383s] -- Install configuration: ""
+[0.383s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/ament_index/resource_index/package_run_dependencies/tugbot_ros2_pkgs
+[0.383s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/ament_index/resource_index/parent_prefix_path/tugbot_ros2_pkgs
+[0.383s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/environment/ament_prefix_path.sh
+[0.383s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/environment/ament_prefix_path.dsv
+[0.383s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/environment/path.sh
+[0.384s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/environment/path.dsv
+[0.384s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/local_setup.bash
+[0.384s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/local_setup.sh
+[0.384s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/local_setup.zsh
+[0.384s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/local_setup.dsv
+[0.384s] -- Installing: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/package.dsv
+[0.384s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/ament_index/resource_index/packages/tugbot_ros2_pkgs
+[0.384s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/cmake/tugbot_ros2_pkgsConfig.cmake
+[0.384s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/cmake/tugbot_ros2_pkgsConfig-version.cmake
+[0.384s] -- Up-to-date: /home/bithan/ros2_ws/install/tugbot_ros2_pkgs/share/tugbot_ros2_pkgs/package.xml
+[0.438s] Invoked command in '/home/bithan/ros2_ws/build/tugbot_ros2_pkgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bithan/ros2_ws/install/my_robot_pkg:/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_ros2_pkgs

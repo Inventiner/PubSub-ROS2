@@ -1,0 +1,6 @@
+[31mCMake Error at cmake_install.cmake:46 (file):
+  file INSTALL cannot find
+  "/home/bithan/ros2_ws/src/tugbot_ros2_pkgs/tugbot_navigation2/map": No such
+  file or directory.
+
+[0m

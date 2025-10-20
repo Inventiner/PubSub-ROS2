@@ -1,0 +1,44 @@
+[0.027s] Invoking command in '/home/bithan/ros2_ws/build/tugbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_description -- -j16 -l16
+[0.076s] Invoked command in '/home/bithan/ros2_ws/build/tugbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_description -- -j16 -l16
+[0.077s] Invoking command in '/home/bithan/ros2_ws/build/tugbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_description
+[0.088s] -- Install configuration: ""
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//launch
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//launch/tugbot_description.launch.py
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/gripper2
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/gripper2/gripper2.dae
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/gripper2/gripper_hand.stl
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/light_link
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/light_link/light.stl
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/light_link/light_led.stl
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/base
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/base/movai-logo.png
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/base/movai_logo.dae
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/base/tugbot_simp.stl
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/base/logo-new.png
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/base/tugbot_simp.dae
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/VLP16_scan.dae
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/VLP16_base_2.dae
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/wheel
+[0.089s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/wheel/wheel.dae
+[0.090s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//meshes/VLP16_base_1.dae
+[0.090s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//urdf
+[0.090s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//urdf/model.sdf
+[0.090s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//urdf/model.urdf
+[0.090s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description//urdf/rviz.rviz
+[0.090s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/ament_index/resource_index/package_run_dependencies/tugbot_description
+[0.090s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/ament_index/resource_index/parent_prefix_path/tugbot_description
+[0.090s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/environment/ament_prefix_path.sh
+[0.091s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/environment/ament_prefix_path.dsv
+[0.091s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/environment/path.sh
+[0.091s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/environment/path.dsv
+[0.092s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/local_setup.bash
+[0.092s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/local_setup.sh
+[0.092s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/local_setup.zsh
+[0.092s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/local_setup.dsv
+[0.092s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/package.dsv
+[0.092s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/ament_index/resource_index/packages/tugbot_description
+[0.092s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/cmake/tugbot_descriptionConfig.cmake
+[0.093s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/cmake/tugbot_descriptionConfig-version.cmake
+[0.093s] -- Installing: /home/bithan/ros2_ws/install/tugbot_description/share/tugbot_description/package.xml
+[0.126s] Invoked command in '/home/bithan/ros2_ws/build/tugbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_description

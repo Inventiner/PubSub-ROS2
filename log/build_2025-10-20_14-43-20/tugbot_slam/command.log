@@ -1,0 +1,6 @@
+Invoking command in '/home/bithan/ros2_ws/build/tugbot_slam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bithan/ros2_ws/src/tugbot_ros2_pkgs/tugbot_slam -DCMAKE_INSTALL_PREFIX=/home/bithan/ros2_ws/install/tugbot_slam
+Invoked command in '/home/bithan/ros2_ws/build/tugbot_slam' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bithan/ros2_ws/src/tugbot_ros2_pkgs/tugbot_slam -DCMAKE_INSTALL_PREFIX=/home/bithan/ros2_ws/install/tugbot_slam
+Invoking command in '/home/bithan/ros2_ws/build/tugbot_slam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_slam -- -j16 -l16
+Invoked command in '/home/bithan/ros2_ws/build/tugbot_slam' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_slam -- -j16 -l16
+Invoking command in '/home/bithan/ros2_ws/build/tugbot_slam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_slam
+Invoked command in '/home/bithan/ros2_ws/build/tugbot_slam' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_slam

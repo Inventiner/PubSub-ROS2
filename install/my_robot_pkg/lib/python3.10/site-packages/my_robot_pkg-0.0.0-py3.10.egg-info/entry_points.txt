@@ -1,0 +1,4 @@
+[console_scripts]
+lidar_processor = my_robot_pkg.lidar_processor_node:main
+robot_driver = my_robot_pkg.robot_driver_node:main
+
