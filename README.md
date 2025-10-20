@@ -1,9 +1,3 @@
-Got it. The provided `setup.py` is the key piece of information. It defines the package name (`my_robot_pkg`) and the filenames for your nodes (`lidar_processor_node.py` and `robot_driver_node.py`).
-
-Here is the updated README, tailored specifically to your project structure and `setup.py` file.
-
----
-
 # Tugbot Simple Obstacle Avoidance in ROS 2
 
 This repository contains a complete ROS 2 workspace demonstrating a basic obstacle avoidance system for the Tugbot in the Gazebo simulator.
@@ -63,10 +57,7 @@ This repository is a self-contained workspace, making setup straightforward.
 Clone this entire repository to your local machine.
 
 ```bash
-# Replace with your repository's URL
-git clone https://github.com/your-username/your-repo-name.git
-
-# Navigate into the workspace directory, which we assume is ros2_ws
+git clone [https://github.com/Inventiner/PubSub-ROS2/](https://github.com/Inventiner/PubSub-ROS2/)
 cd ros2_ws
 ```
 
@@ -167,5 +158,3 @@ You can easily tweak the robot's behavior by editing the Python scripts located 
     command.linear.x = 0.2  # Forward speed in m/s
     command.angular.z = 0.5  # Turning speed in rad/s
     ```
-
-Because the workspace was built with `--symlink-install`, you do **not** need to rebuild after changing Python scripts. Simply stop and restart the nodes for the changes to take effect.
