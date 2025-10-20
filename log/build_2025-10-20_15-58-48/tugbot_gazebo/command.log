@@ -1,4 +1,0 @@
-Invoking command in '/home/bithan/ros2_ws/build/tugbot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bithan/ros2_ws/install/my_robot_pkg:/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_gazebo -- -j16 -l16
-Invoked command in '/home/bithan/ros2_ws/build/tugbot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bithan/ros2_ws/install/my_robot_pkg:/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_gazebo -- -j16 -l16
-Invoking command in '/home/bithan/ros2_ws/build/tugbot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bithan/ros2_ws/install/my_robot_pkg:/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_gazebo
-Invoked command in '/home/bithan/ros2_ws/build/tugbot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bithan/ros2_ws/install/my_robot_pkg:/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_gazebo

@@ -1,6 +1,0 @@
-Invoking command in '/home/bithan/ros2_ws/build/tugbot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bithan/ros2_ws/src/tugbot_ros2_pkgs/tugbot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/bithan/ros2_ws/install/tugbot_navigation2
-Invoked command in '/home/bithan/ros2_ws/build/tugbot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bithan/ros2_ws/src/tugbot_ros2_pkgs/tugbot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/bithan/ros2_ws/install/tugbot_navigation2
-Invoking command in '/home/bithan/ros2_ws/build/tugbot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_navigation2 -- -j16 -l16
-Invoked command in '/home/bithan/ros2_ws/build/tugbot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bithan/ros2_ws/build/tugbot_navigation2 -- -j16 -l16
-Invoking command in '/home/bithan/ros2_ws/build/tugbot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_navigation2
-Invoked command in '/home/bithan/ros2_ws/build/tugbot_navigation2' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bithan/ros2_ws/build/tugbot_navigation2

@@ -1,9 +1,0 @@
-/home/bithan/ros2_ws/build/tugbot_ros2_pkgs/CMakeFiles/uninstall.dir
-/home/bithan/ros2_ws/build/tugbot_ros2_pkgs/CMakeFiles/tugbot_ros2_pkgs_uninstall.dir
-/home/bithan/ros2_ws/build/tugbot_ros2_pkgs/CMakeFiles/test.dir
-/home/bithan/ros2_ws/build/tugbot_ros2_pkgs/CMakeFiles/edit_cache.dir
-/home/bithan/ros2_ws/build/tugbot_ros2_pkgs/CMakeFiles/rebuild_cache.dir
-/home/bithan/ros2_ws/build/tugbot_ros2_pkgs/CMakeFiles/list_install_components.dir
-/home/bithan/ros2_ws/build/tugbot_ros2_pkgs/CMakeFiles/install.dir
-/home/bithan/ros2_ws/build/tugbot_ros2_pkgs/CMakeFiles/install/local.dir
-/home/bithan/ros2_ws/build/tugbot_ros2_pkgs/CMakeFiles/install/strip.dir

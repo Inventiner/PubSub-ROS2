@@ -1,1 +1,0 @@
-Invoking command in '/home/bithan/ros2_ws/build/tugbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bithan/ros2_ws/src/tugbot_ros2_pkgs/tugbot_description -DCMAKE_INSTALL_PREFIX=/home/bithan/ros2_ws/install/tugbot_description

@@ -1,9 +1,0 @@
-/home/bithan/ros2_ws/build/tugbot_gazebo/CMakeFiles/uninstall.dir
-/home/bithan/ros2_ws/build/tugbot_gazebo/CMakeFiles/tugbot_gazebo_uninstall.dir
-/home/bithan/ros2_ws/build/tugbot_gazebo/CMakeFiles/test.dir
-/home/bithan/ros2_ws/build/tugbot_gazebo/CMakeFiles/edit_cache.dir
-/home/bithan/ros2_ws/build/tugbot_gazebo/CMakeFiles/rebuild_cache.dir
-/home/bithan/ros2_ws/build/tugbot_gazebo/CMakeFiles/list_install_components.dir
-/home/bithan/ros2_ws/build/tugbot_gazebo/CMakeFiles/install.dir
-/home/bithan/ros2_ws/build/tugbot_gazebo/CMakeFiles/install/local.dir
-/home/bithan/ros2_ws/build/tugbot_gazebo/CMakeFiles/install/strip.dir
