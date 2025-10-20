@@ -52,21 +52,44 @@ Before you begin, ensure you have the following installed on your system (Ubuntu
 
 This repository is a self-contained workspace, making setup straightforward.
 
-### 1. Clone the Repository
+### Installation Using Script
+
+To simplify setup, you can use the provided install.sh script to build the workspace and prepare the environment automatically.
+
+From the root of the workspace (PubSub-ROS2), run:
+
+```
+./install.sh
+```
+
+This script will:
+- Source your ROS 2 environment
+- Build all packages using colcon build
+- Set up the necessary environment for simulation
+
+> [!NOTE]  
+> If the script fails, make sure it is executable:
+> ```
+> chmod +x install.sh
+> ```
+
+### Manual Installation 
+
+#### 1. Clone the Repository
 
 Clone this entire repository to your local machine.
 
 ```bash
-git clone [https://github.com/Inventiner/PubSub-ROS2/](https://github.com/Inventiner/PubSub-ROS2/)
-cd ros2_ws
+git clone https://github.com/Inventiner/PubSub-ROS2.git
+cd PubSub-ROS2
 ```
 
-### 2. Verify the File Structure
+#### 2. Verify the File Structure
 
-Your workspace (`ros2_ws`) must contain the following structure for the build to succeed. The `tugbot_ros2_pkgs` is for the simulation, and `my_robot_pkg` is for your custom logic.
+Your workspace (`PubSub-ROS2`) must contain the following structure for the build to succeed. The `tugbot_ros2_pkgs` is for the simulation, and `my_robot_pkg` is for your custom logic.
 
 ```
-ros2_ws/
+PubSub-ROS2/
 ├── src/
 │   ├── tugbot_ros2_pkgs/      # Simulation package
 │   │   └── ...
@@ -81,31 +104,65 @@ ros2_ws/
 └── ...
 ```
 
-### 3. Build the Workspace
+#### 3. Build the Workspace
 
-From the root of the workspace (`ros2_ws`), run `colcon build`. This will compile the packages and make your Python nodes executable.
+From the root of the workspace (`PubSub-ROS2`), run `colcon build`. This will compile the packages and make your Python nodes executable.
 
 ```bash
-# Make sure you are in the root of the workspace (e.g., ~/ros2_ws)
-colcon build --symlink-install
+# Make sure you are in the root of the workspace (e.g., ~/)
+colcon build 
 ```
 
 ## Running the Simulation
 
+### Run the Simulation Using Script
+
+Instead of launching each component in a separate terminal manually, you can use the provided script to automatically launch the simulation and all ROS 2 nodes in GNOME Terminal tabs.
+
+1. Start the Simulation
+
+From the root of your workspace, run:
+
+```
+./run_sim.sh
+```
+This script will:
+- Launch Ignition Gazebo with the Tugbot
+- Start the Lidar Processor node
+- Start the Robot Driver node
+- Each will open in a new GNOME Terminal tab for easy monitoring.
+
+### 2. Stop the Simulation
+
+To cleanly shut down all simulation components, use the provided stop_sim.sh script:
+```
+./stop_sim.sh
+
+```
+
+This script will stop:
+- Ignition Gazebo
+- Gazebo Classic (if running)
+- Lidar Processor node
+- Robot Driver node
+
+> [!NOTE] Make sure stop_simulation.sh is executable:
+> ``` chmod +x stop_sim.sh ```
+
+### Manual Run
 To run the full demo, you will need **three separate terminals**.
 
-### Important: Source the Workspace
-
-In **each new terminal** you open, you must first source the workspace's setup file. This allows ROS 2 to find the packages and executables you just built.
+> [!IMPORTANT] 
+> In **each new terminal** you open, you must first source the workspace's setup file. This allows ROS 2 to find the packages and executables you just built.
 
 ```bash
-# From the root of your workspace (e.g., ~/ros2_ws)
+# From the root of your workspace (e.g., ~/PubSub-ROS2)
 source install/setup.bash
 ```
 
 ---
 
-### **Terminal 1: Launch the Gazebo Simulation**
+#### **Terminal 1: Launch the Gazebo Simulation**
 
 This command starts the Gazebo simulator with the Tugbot in the depot world.
 
@@ -116,7 +173,7 @@ Wait for the Gazebo window to appear and the robot model to load.
 
 ---
 
-### **Terminal 2: Run the Lidar Processor Node**
+#### **Terminal 2: Run the Lidar Processor Node**
 
 This node reads the Lidar data and publishes collision warnings. The executable name `lidar_processor` is defined in your `setup.py`.
 
@@ -127,7 +184,7 @@ You should see the output: `[INFO] [lidar_processor_node]: Lidar Processor Node 
 
 ---
 
-### **Terminal 3: Run the Robot Driver Node**
+#### **Terminal 3: Run the Robot Driver Node**
 
 This node listens for the warnings and controls the robot. The executable name `robot_driver` is also defined in your `setup.py`. As soon as you run this, the robot will start moving.
 
